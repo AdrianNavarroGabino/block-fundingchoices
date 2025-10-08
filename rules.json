@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||fundingchoices",
+      "resourceTypes": ["script", "image", "xmlhttprequest", "sub_frame", "object", "other"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||fundingchoicesmessages",
+      "resourceTypes": ["script", "image", "xmlhttprequest", "sub_frame", "object", "other"]
+    }
+  }
+]
