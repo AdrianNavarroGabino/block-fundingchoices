@@ -1,3 +1,5 @@
+import whitelist from './whitelist';
+
 (function removeFundingChoicesNodes() {
   const selectorCandidates = [
     'iframe',
@@ -6,6 +8,10 @@
     'link',
     'img'
   ];
+
+  if (whitelist.some((domain) => window.location.hostname.includes(domain))) {
+    return;
+  }
 
   function matchesFundingChoices(node) {
     try {
